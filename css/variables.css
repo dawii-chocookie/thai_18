@@ -1,0 +1,80 @@
+:root {
+  /* Palette principale */
+  --color-violet-950: #2b123f;
+  --color-violet-900: #3f1b5b;
+  --color-violet-800: #593078;
+  --color-violet-700: #74479a;
+  --color-violet-600: #9364bd;
+  --color-violet-500: #b78be3;
+  --color-violet-300: #dcc4f7;
+  --color-lavender: #f0e5ff;
+  --color-ivory: #fffdf8;
+  --color-white: #ffffff;
+  --color-gold: #cfa85a;
+  --color-gold-soft: #f5df9f;
+  --color-gold-deep: #967036;
+
+  /* Couleurs fonctionnelles */
+  --color-bg: var(--color-violet-950);
+  --color-bg-soft: #6f4a91;
+  --color-surface: rgba(255, 253, 248, 0.16);
+  --color-surface-strong: rgba(255, 253, 248, 0.25);
+  --color-border: rgba(240, 229, 255, 0.36);
+  --color-border-gold: rgba(207, 168, 90, 0.5);
+  --color-text: var(--color-ivory);
+  --color-text-muted: rgba(255, 253, 248, 0.84);
+  --color-text-soft: rgba(240, 229, 255, 0.78);
+  --color-accent: var(--color-gold);
+
+  /* Typographies */
+  --font-title: "Cormorant Garamond", "Cinzel", Georgia, serif;
+  --font-body: "Lora", "Inter", Georgia, serif;
+  --font-luxury: "Cinzel", "Cormorant Garamond", Georgia, serif;
+  --font-script: "Great Vibes", "Parisienne", "Brush Script MT", cursive;
+  --font-letter: "Dancing Script", "Parisienne", "Brush Script MT", cursive;
+
+  --text-xs: clamp(0.78rem, 0.74rem + 0.15vw, 0.86rem);
+  --text-sm: clamp(0.9rem, 0.86rem + 0.18vw, 1rem);
+  --text-md: clamp(1rem, 0.95rem + 0.25vw, 1.12rem);
+  --text-lg: clamp(1.18rem, 1.08rem + 0.5vw, 1.45rem);
+  --text-xl: clamp(1.45rem, 1.22rem + 1vw, 2rem);
+  --text-2xl: clamp(2rem, 1.45rem + 2.2vw, 3.35rem);
+  --text-hero: clamp(3rem, 2rem + 5vw, 7rem);
+
+  /* Espacements */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --space-9: 6rem;
+
+  /* Layout */
+  --container-sm: 720px;
+  --container-md: 1040px;
+  --container-lg: 1280px;
+  --section-padding: clamp(4rem, 8vw, 8rem);
+
+  /* Bordures */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-pill: 999px;
+
+  /* Ombres et lumières */
+  --shadow-soft: 0 18px 60px rgba(43, 18, 63, 0.24);
+  --shadow-deep: 0 30px 90px rgba(43, 18, 63, 0.42);
+  --shadow-violet: 0 0 34px rgba(183, 139, 227, 0.42);
+  --shadow-gold: 0 0 28px rgba(207, 168, 90, 0.36);
+  --glow-violet: 0 0 24px rgba(220, 196, 247, 0.62), 0 0 70px rgba(147, 100, 189, 0.28);
+  --glow-gold: 0 0 18px rgba(245, 223, 159, 0.62), 0 0 52px rgba(207, 168, 90, 0.26);
+
+  /* Effets */
+  --blur-glass: blur(24px);
+  --transition-fast: 180ms ease;
+  --transition-base: 320ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-slow: 760ms cubic-bezier(0.16, 1, 0.3, 1);
+}

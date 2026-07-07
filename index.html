@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Expérience interactive créée pour les 18 ans de Thaïcha.">
+    <title>Thaïcha - 18 ans</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:wght@500;600;700&family=Dancing+Script:wght@500;600&family=Great+Vibes&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" href="assets/images/portrait_07.jpg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+  </head>
+  <body>
+    <div class="loader" data-loader aria-live="polite" aria-label="Chargement de l'experience">
+      <div class="loader__aura"></div>
+      <div class="loader__particles" data-loader-particles></div>
+      <div class="loader__content">
+        <div class="loader__ring" aria-hidden="true"></div>
+        <p class="loader__label">Préparation d'un instant magique</p>
+      </div>
+    </div>
+
+    <main>
+      <div class="cinematic-intro" data-intro>
+      <div class="intro__light intro__light--violet"></div>
+      <div class="intro__light intro__light--gold"></div>
+      <div class="intro__stars" data-stars aria-hidden="true"></div>
+      <div class="intro__dust" data-dust aria-hidden="true"></div>
+
+      <section class="intro__scene section--full" aria-labelledby="intro-title">
+        <div class="intro__content" data-parallax-layer>
+          <p class="eyebrow intro__eyebrow">18 ans de lumière</p>
+          <h1 class="intro__title title title--hero" id="intro-title" data-title>Thaïcha</h1>
+          <p class="intro__message" data-message>Une histoire unique commence...</p>
+          <button class="btn intro__button" type="button" data-enter-button>
+            Entrer dans ton histoire
+          </button>
+        </div>
+      </section>
+      </div>
+
+      <section class="home section--full" id="accueil" data-home aria-labelledby="home-title">
+        <div class="home__ambient home__ambient--violet"></div>
+        <div class="home__ambient home__ambient--gold"></div>
+        <div class="home__grain" aria-hidden="true"></div>
+
+        <div class="container home__layout">
+          <div class="home__portrait-wrap" data-home-item>
+            <figure class="home__portrait" aria-label="Portrait principal de Thaïcha">
+              <div class="home__portrait-glow"></div>
+              <img src="assets/images/portrait_07.jpg" alt="Portrait principal de Thaïcha">
+            </figure>
+          </div>
+
+          <div class="home__content">
+            <p class="eyebrow home__eyebrow" data-home-item>Bienvenue Thaïcha</p>
+            <h2 class="home__title title title--section" id="home-title" data-home-item>
+              Bienvenue dans ton histoire
+            </h2>
+            <p class="home__intro" data-home-item>
+              Un voyage rempli de souvenirs, de sourires et de moments précieux commence maintenant.
+            </p>
+
+            <article class="home__card glass" data-home-item>
+              <p class="home__card-label">Pour toi, Thaïcha ✨</p>
+              <p>
+                Aujourd'hui, tu franchis une étape importante.<br>
+                Ce voyage a été créé pour célébrer la personne merveilleuse que tu es, les souvenirs qui ont construit ton histoire et les beaux moments qui t'attendent encore.
+              </p>
+              <p class="home__card-signature">KEYAMA 💜</p>
+            </article>
+
+            <button class="home__discover" type="button" data-home-item aria-label="Découvrir ton histoire">
+              <span>Découvrir ton histoire</span>
+              <span class="home__discover-line" aria-hidden="true"></span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery section" id="galerie" data-gallery-section aria-label="Galerie de souvenirs">
+        <div class="gallery__ambient gallery__ambient--mauve"></div>
+        <div class="gallery__ambient gallery__ambient--gold"></div>
+
+        <div class="container">
+          <div class="gallery__header" data-gallery-reveal>
+            <p class="eyebrow">Galerie de souvenirs</p>
+            <p class="gallery__intro">
+              Une collection de fragments tendres, de sourires et d'instants qui gardent leur lumière.
+            </p>
+          </div>
+
+          <div class="gallery__grid" data-gallery-grid aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="video-memory section" id="videos" data-video-section aria-label="Souvenirs en vidéo">
+        <div class="video-memory__ambient video-memory__ambient--mauve"></div>
+        <div class="video-memory__ambient video-memory__ambient--gold"></div>
+
+        <div class="container video-memory__inner">
+          <div class="video-memory__intro" data-video-reveal>
+            <p class="video-memory__line" data-video-intro-text>Certains souvenirs méritent d'être revécus...</p>
+          </div>
+
+          <div class="video-memory__grid" data-video-grid aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="letter-section section" id="lettre" data-letter-section aria-label="Lettre personnelle">
+        <div class="letter-section__ambient letter-section__ambient--violet"></div>
+        <div class="letter-section__ambient letter-section__ambient--gold"></div>
+
+        <div class="container letter-section__inner">
+          <div class="letter-section__intro" data-letter-reveal>
+            <p class="eyebrow">Des mots précieux</p>
+            <p class="letter-section__line">Deux lettres, deux voix, un même amour à offrir.</p>
+          </div>
+
+          <div class="letters-grid" data-letters-grid aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="qualities-section section" id="messages" data-qualities-section aria-label="Messages personnels et qualités">
+        <div class="qualities-section__ambient qualities-section__ambient--violet"></div>
+        <div class="qualities-section__ambient qualities-section__ambient--gold"></div>
+
+        <div class="container">
+          <div class="qualities-section__header" data-qualities-reveal>
+            <p class="eyebrow">Ce qui te rend unique</p>
+            <p class="qualities-section__intro">Quelques reflets de ce que les autres voient en toi.</p>
+          </div>
+
+          <div class="qualities-grid" data-qualities-grid aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="surprise-section section" id="surprise" data-surprise-section aria-label="Surprise finale">
+        <div class="surprise-section__ambient surprise-section__ambient--violet"></div>
+        <div class="surprise-section__ambient surprise-section__ambient--gold"></div>
+
+        <div class="container surprise-section__inner">
+          <div class="surprise-section__intro" data-surprise-reveal>
+            <p class="eyebrow">Une dernière surprise</p>
+            <p class="surprise-section__line">Elle attendait simplement le bon moment.</p>
+          </div>
+
+          <button class="surprise-box" type="button" data-surprise-open aria-label="Découvrir la surprise">
+            <span class="surprise-box__glow" aria-hidden="true"></span>
+            <span class="surprise-box__lid" aria-hidden="true"></span>
+            <span class="surprise-box__body" aria-hidden="true"></span>
+            <span class="surprise-box__ribbon surprise-box__ribbon--vertical" aria-hidden="true"></span>
+            <span class="surprise-box__ribbon surprise-box__ribbon--horizontal" aria-hidden="true"></span>
+            <span class="surprise-box__label">Découvrir</span>
+          </button>
+
+          <article class="surprise-reveal" data-surprise-content aria-live="polite">
+            <p class="surprise-reveal__message" data-surprise-message></p>
+            <div class="surprise-reveal__media" data-surprise-media></div>
+            <p class="surprise-reveal__memory" data-surprise-memory></p>
+          </article>
+        </div>
+      </section>
+
+      <section class="final-section section--full" id="grand-final" data-final-section aria-label="Grand final de célébration">
+        <div class="final-section__sky" aria-hidden="true"></div>
+        <div class="final-section__lights" aria-hidden="true"></div>
+        <div class="final-section__particles" data-final-particles aria-hidden="true"></div>
+        <div class="final-section__confetti" data-final-confetti aria-hidden="true"></div>
+
+        <div class="container final-section__content" data-final-reveal>
+          <p class="eyebrow">Le grand final</p>
+          <h2 class="final-section__title" data-final-title>Joyeux 18ᵉ anniversaire Thaïcha</h2>
+          <p class="final-section__message" data-final-message></p>
+        </div>
+      </section>
+    </main>
+
+    <div class="lightbox" data-lightbox aria-hidden="true" role="dialog" aria-modal="true" aria-label="Visionneuse photo">
+      <button class="lightbox__close" type="button" data-lightbox-close aria-label="Fermer la photo">×</button>
+      <button class="lightbox__nav lightbox__nav--prev" type="button" data-lightbox-prev aria-label="Photo précédente">‹</button>
+      <figure class="lightbox__figure">
+        <img class="lightbox__image" src="" alt="" data-lightbox-image>
+        <figcaption class="lightbox__caption" data-lightbox-caption></figcaption>
+      </figure>
+      <button class="lightbox__nav lightbox__nav--next" type="button" data-lightbox-next aria-label="Photo suivante">›</button>
+    </div>
+
+    <div class="video-player" data-video-player aria-hidden="true" role="dialog" aria-modal="true" aria-label="Lecteur vidéo">
+      <button class="video-player__close" type="button" data-video-close aria-label="Fermer la vidéo">×</button>
+      <div class="video-player__frame">
+        <video class="video-player__media" data-video-media controls playsinline></video>
+        <div class="video-player__details">
+          <p class="video-player__title" data-video-title></p>
+          <p class="video-player__description" data-video-description></p>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/animations.js" defer></script>
+    <script src="js/gallery.js" defer></script>
+    <script src="js/video.js" defer></script>
+    <script src="js/letter.js" defer></script>
+    <script src="js/messages.js" defer></script>
+    <script src="js/surprise.js" defer></script>
+    <script src="js/final.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

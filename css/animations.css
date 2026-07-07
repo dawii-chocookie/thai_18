@@ -1,0 +1,356 @@
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes revealUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatSoft {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+@keyframes pulseGlow {
+  0%,
+  100% {
+    opacity: 0.72;
+    filter: drop-shadow(0 0 10px rgba(143, 69, 232, 0.32));
+  }
+
+  50% {
+    opacity: 1;
+    filter: drop-shadow(0 0 24px rgba(240, 217, 153, 0.48));
+  }
+}
+
+@keyframes loaderSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes driftParticle {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 28px, 0) scale(0.72);
+  }
+
+  22%,
+  72% {
+    opacity: 0.72;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--move-x, 24px), -44px, 0) scale(1);
+  }
+}
+
+@keyframes starTwinkle {
+  0%,
+  100% {
+    opacity: 0.18;
+    transform: scale(0.72);
+  }
+
+  50% {
+    opacity: 0.95;
+    transform: scale(1.18);
+  }
+}
+
+@keyframes goldDust {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 36px, 0) scale(0.7);
+  }
+
+  28%,
+  68% {
+    opacity: 0.72;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--move-x, -18px), -58px, 0) scale(1.08);
+  }
+}
+
+@keyframes introBreath {
+  0%,
+  100% {
+    opacity: 0.62;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.9;
+    transform: scale(1.04);
+  }
+}
+
+@keyframes titleReveal {
+  from {
+    opacity: 0;
+    filter: blur(18px) drop-shadow(0 0 0 rgba(215, 181, 109, 0));
+    transform: translateY(30px) scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    filter: blur(0) drop-shadow(0 0 20px rgba(215, 181, 109, 0.34));
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes softReveal {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes revealDepth {
+  from {
+    opacity: 0;
+    transform: translateY(32px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes sealBreak {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1) rotate(0deg);
+  }
+
+  48% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.08) rotate(-4deg);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.58) rotate(18deg);
+  }
+}
+
+@keyframes sealShardLeft {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) rotate(0deg);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(-22px, -10px) rotate(-28deg);
+  }
+}
+
+@keyframes sealShardRight {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) rotate(0deg);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(20px, 12px) rotate(32deg);
+  }
+}
+
+@keyframes paperWrite {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+    filter: blur(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+@keyframes cardShimmer {
+  0%,
+  62%,
+  100% {
+    opacity: 0;
+    transform: translateX(-52%) rotate(8deg);
+  }
+
+  72% {
+    opacity: 1;
+  }
+
+  88% {
+    opacity: 0;
+    transform: translateX(52%) rotate(8deg);
+  }
+}
+
+@keyframes portraitShimmer {
+  0%,
+  58%,
+  100% {
+    opacity: 0;
+    transform: translateX(-72%) rotate(8deg);
+  }
+
+  70% {
+    opacity: 0.82;
+  }
+
+  88% {
+    opacity: 0;
+    transform: translateX(72%) rotate(8deg);
+  }
+}
+
+@keyframes giftGlow {
+  0%,
+  100% {
+    opacity: 0.62;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+}
+
+@keyframes finalFloat {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8vh, 0) scale(0.8);
+  }
+
+  20%,
+  78% {
+    opacity: 0.88;
+  }
+
+  to {
+    opacity: 0;
+    transform: translate3d(18px, -92vh, 0) scale(1.08);
+  }
+}
+
+@keyframes confettiFall {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -18vh, 0) rotate(var(--rotate));
+  }
+
+  12%,
+  82% {
+    opacity: 0.9;
+  }
+
+  to {
+    opacity: 0;
+    transform: translate3d(28px, 96vh, 0) rotate(calc(var(--rotate) + 260deg));
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn var(--transition-slow) both;
+}
+
+.animate-fade-out {
+  animation: fadeOut var(--transition-slow) both;
+}
+
+.animate-reveal-up {
+  animation: revealUp 900ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-float {
+  animation: floatSoft 5.5s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 3.4s ease-in-out infinite;
+}
+
+.animate-title-reveal {
+  animation: titleReveal 1.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-soft-reveal {
+  animation: softReveal 1s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-reveal-depth {
+  animation: revealDepth 1.15s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-gallery-in {
+  animation: revealDepth 900ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-video-in {
+  animation: revealDepth 1.05s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-quality-in {
+  animation: revealDepth 950ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.is-written {
+  animation: paperWrite 950ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+  }
+}
